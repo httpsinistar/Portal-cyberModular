@@ -65,8 +65,8 @@
       margin-bottom: calc(110px + 3%) !important;
     }
     .galeria {
-      max-width: 20%;
-      min-height: 300px;
+      min-width: 100%;
+      max-height: 500px;
       object-fit: cover;
       margin-right: -9px;
     }
@@ -139,23 +139,38 @@
   
       <div id="produtos"> <!-- Galeria de imagens -->
         <h2>Explore nosso catálogo!</h2>
-        <div class="w3-display-container" style="margin:0px 8px; border-left: 5px solid #1829e4">
-          <div>
-            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse1.jpg" alt="Mouse cyberModular cinza">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse2.jpg" alt="Mouse cyberModular chrome verde">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse3.jpg" alt="Mouse cyberModular prata">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse4.jpg" alt="Mouse cyberModular branco">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse5.jpg" alt="Mouse cyberModular chrome roxo">
-          </div>
-          <div>
-            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado1.jpg" alt="Teclado cyberModular neon laranja">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado2.jpg" alt="Teclado cyberModular neon verde">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado3.png" alt="Teclado cyberModular azul">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado4.jpeg" alt="Teclado cyberModular branco">
-            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado5.png" alt="Teclado cyberModular preto/verde">
-          </div>
+        <div class="w3-display-container" style="max-width:100%; margin:0px 8px; border-left: 5px solid #1829e4">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/mouse1.jpg" alt="Mouse cyberModular - Cinza >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/mouse2.jpg" alt="Mouse cyberModular - Verde Chromado >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/mouse3.jpg" alt="Mouse cyberModular - Prata >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/mouse4.jpg" alt="Mouse cyberModular - Branco >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/mouse5.jpg" alt="Mouse cyberModular - Roxo Chromado >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/teclado1.jpg" alt="Teclado cyberModular - Laranja Neon >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/teclado2.jpg" alt="Teclado cyberModular - Verde Neon >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/teclado3.png" alt="Teclado cyberModular - Marinho >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/teclado4.jpeg" alt="Teclado cyberModular - Branco >>">
+          <img class="w3-image w3-hover-grayscale w3-animate-opacity galeria" src="img/teclado5.png" alt="Teclado cyberModular - Cyberpunk >>">
           <div class="w3-display-middle"><button class="w3-btn w3-ripple w3-round w3-xxlarge">Monte já o seu!</button></div> <!--Botão (fictício) que leva ao catálogo/"interface de customização"-->
+          <div class="w3-display-bottomleft w3-container w3-indigo w3-text-white"><p id="caption"></p></div>
         </div>
+        <script>
+          var index = 0;
+          carousel();
+
+          function carousel() {
+            var i;
+            var x = document.getElementsByClassName("galeria");
+            let captionText = document.getElementById("caption");
+            for (i = 0; i < x.length; i++) {
+              x[i].style.display = "none";
+            }
+            index++;
+            if (index > x.length) { index = 1 }
+            x[index - 1].style.display = "block";
+            setTimeout(carousel, 3000); //Imagem é trocada a cada 3 segundos
+            captionText.innerHTML = x[index - 1].alt; //Descrição muda com o atributo alt de cada imagem
+          }
+        </script>
       </div>
 
       <div id="parceiros"> <!-- Empresas baseadas no dialogo com IA, logos genéricas baixadas do BrandCrowd -->
