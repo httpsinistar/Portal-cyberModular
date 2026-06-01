@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href='https://fonts.googleapis.com/css?family=Orbitron' rel='stylesheet'> <!-- Fontes gratuitas do Google -->
+  <link href='https://fonts.googleapis.com/css?family=Roboto Mono' rel='stylesheet'>
+  <title>Portal | cyberModular</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-image: repeating-radial-gradient(#010101, black 5%, #020202 10%);
+      color: #737f89;
+      font-family: "Roboto Mono", 'Courier New', Courier, monospace;
+    }
+    h1, h2, h3, h4 {
+      font-family: "Orbitron";
+    }
+    h2 {
+      color: white;
+      padding: 5px;
+      border-bottom: 7px double #1829e4;
+      border-right: 5px solid #1829e4;
+      background-image: linear-gradient(to right, #181818, #454545);
+      margin: 24px 8px 0px 8px;
+    }
+    h3, h4 {
+      color:#aec7dc;
+    }
+    ul {
+      list-style: square;
+    }
+    ul li {
+      margin-bottom: 0.5em;
+    }
+    ol {
+      list-style:lower-greek;
+    }
+    .w3-hover-black:hover { /* estilo dos botões sidebar com hover */
+      background-color: #454545 !important;
+      color: white;
+      text-shadow: 0px 0px 5px white;
+    }
+    .w3-sidebar {
+      color:#cccccc;
+      width: 10%;
+      background-color: #2b2b2b;
+    }
+    #main {
+      margin-left: 10%;      
+    }
+    .w3-top, .w3-bottom {
+      background-image: radial-gradient(black 55%, #212121);
+      color:rgb(255, 255, 255);
+      width: 90%;
+      max-height: 110px;
+    }
+    #conteudo { /* espaça conteúdo pra não ficar dentro do cabeçalho ou rodapé */
+      padding-top: calc(110px + 1%) !important;
+      margin-bottom: calc(110px + 3%) !important;
+    }
+    .galeria {
+      max-width: 20%;
+      min-height: 300px;
+      object-fit: cover;
+      margin-right: -9px;
+    }
+    .w3-btn {
+      font-family: "Orbitron";
+      color: #000000;
+      background: white;
+      border: 1px solid #000000;
+    }
+    .w3-btn:hover {
+      color: white;
+      text-shadow: 0px 0px 5px white;
+      background: #000000;
+      border: 3px solid white;
+    }
+    @media only screen and (max-width: 995px) {
+      #main {margin-left: 0}
+      .w3-top, .w3-bottom {width:100%;}
+    }
+  </style>
+</head>
+<body>
+  <nav class="w3-sidebar w3-bar-block w3-center w3-hide-small w3-hide-medium" style="align-content: space-evenly"> <!-- Menu de navegação sidebar pra Desktop -->
+    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hover-black" style="min-height:25%"><i class="fa fa-home w3-xxlarge" style="margin-top: 40%;"></i><p>Home</p></a>
+    <a href="#produtos" class="w3-bar-item w3-button w3-padding-large w3-hover-black" style="min-height:25%"><i class="fa fa-user w3-xxlarge" style="margin-top: 40%;"></i><p>Produtos</p></a>
+    <a href="#parceiros" class="w3-bar-item w3-button w3-padding-large w3-hover-black" style="min-height:25%"><i class="fa fa-columns w3-xxlarge" style="margin-top: 40%;"></i><p>Parceiros</p></a>
+    <a href="#faq" class="w3-bar-item w3-button w3-padding-large w3-hover-black" style="min-height:25%"><i class="fa fa-handshake-o w3-xxlarge" style="margin-top: 40%;"></i><p>FAQ</p></a>
+  </nav>
+
+  <div class="w3-top w3-hide-large" style="margin-top: 110px; background:#000000"> <!-- Menu de navegação mobile-->
+    <nav class="w3-bar w3-center w3-small">
+      <a href="#home" class="w3-bar-item w3-button w3-hover-white" style="width:25% ">HOME</a>
+      <a href="#produtos" class="w3-bar-item w3-button w3-hover-white" style="width:25% ">PRODUTOS</a>
+      <a href="#parceiros" class="w3-bar-item w3-button w3-hover-white" style="width:27%">PARCEIROS</a>
+      <a href="#faq" class="w3-bar-item w3-button w3-hover-white" style="width:23%">FAQ</a>
+    </nav>
+  </div>
+
+  <div id="main"> <!-- Limite do cabeçalho, rodapé e conteúdo -->
+    <header class="w3-container w3-top w3-padding-16 w3-border-bottom w3-border-dark-gray"> <!--Cabeçalho-->
+      <img src="img/logotipo.png" alt="Logo cyberModular" class="w3-image" style="max-width:250px">
+      <h1 class="w3-wide w3-right w3-hide-small w3-hide-medium" style="text-transform:uppercase; text-shadow: 0px 0px 5px rgb(255, 255, 255)">Você no comando_</h1> <!--Desaparece em Mobile-->
+    </header>
+
+    <div class="w3-padding-large" id="conteudo"> <!-- Reune todos os elementos de conteúdo da página (conforme navegação) entre cabeçalho e rodapé -->
+      <div id="home"> <!-- Informações sobre a empresa -->
+        <h2>Design ergonômico, feito "sob medida"</h2>
+        <div class="w3-row w3-row-padding" style="max-height:min-content">
+          <div class="w3-twothird w3-margin-right w3-padding" style="border-left: 5px solid #1829e4">
+            <h3>Conheça nossa história >></h3>
+            <p>A cyberModular teve início no outono de 2022 com os esforços de nossos dois fundadores. Jovens empresários, cansados de periféricos genéricos e desconfortáveis em meio a onda de popularidade de acessórios "gamer", reuniram uma equipe de artistas e engenheiros para concretizar uma empresa startup, e a Cyber foi recebida de braços abertos por usuários de todos os demográficos. Fomos pioneiros na área de informática do mercado nacional, trazendo a customização de aparelhos periféricos para o Brasil e nôs destacando de nossos competidores com nosso visual iconico e atenção especial ao alívio de sequelas fisiológicas. Hoje, transformamos setups em toda a America Latina, e continuamos expandindo nosso alcance pelo mundo afora!</p>
+            <h3>Na cyberModular, priorizamos seu conforto >></h3>
+            <p>
+              Nossa missão é providenciar nossa engenharia ergonômica avançada para que cada usuário construa um produto de acordo com suas necessidades físicas e sensibilidades estéticas, proporcionando conforto personalizado sem concessões visuais.</p>
+            <p>
+              Nessa era em que sequelas pelo uso prolongado de periféricos mal-adaptados ao corpo humano são cada vez mais prevalentes, respeitamos que todos os corpos são unicos. Para manter nosso serviço consistente, baseamos nosso controle de qualidade nos valores principais que nos representam:
+            </p>
+              <ul>
+                <li>Acessibilidade sem o sacrifício de qualidade, com preços justos e uma interface de customização de uso intuitívo;</li>
+                <li>A liberdade do usuário de decidir o que é melhor para ele, e a manutenção diligente do registro de peças e opções cosméticas para informar e enriquecer essas decisões;</li>
+                <li>As precauções para um futuro sustentável, visando a produção de aparelhos duráveis e eco-friendly, pelo uso de materiais reciclados de alta qualidade.</li>
+              </ul>
+              <p class="w3-card w3-indigo w3-text-white w3-round" style="padding: 8px; margin-top:24px;">Estamos sempre buscando aprimorar nosso serviço e desenvolver novas tecnologias! Nossos objetivos em progresso atuais incluem <strong>uma nova linha de design com visual retro-futurista</strong>, <strong>apoios de pulso com controle térmico</strong> e <strong>fones de ouvido com cancelamento de ruído ativo.</strong></p>
+          </div>
+          <div class="w3-rest">
+              <img class="w3-hover-grayscale" src="img/splash.jpg" alt="Foto promocional de periféricos de computador" style="max-height:100vh; object-fit:cover">
+          </div>
+        </div>
+      </div>
+  
+      <div id="produtos"> <!-- Galeria de imagens -->
+        <h2>Explore nosso catálogo!</h2>
+        <div class="w3-display-container" style="margin:0px 8px; border-left: 5px solid #1829e4">
+          <div>
+            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse1.jpg" alt="Mouse cyberModular cinza">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse2.jpg" alt="Mouse cyberModular chrome verde">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse3.jpg" alt="Mouse cyberModular prata">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse4.jpg" alt="Mouse cyberModular branco">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/mouse5.jpg" alt="Mouse cyberModular chrome roxo">
+          </div>
+          <div>
+            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado1.jpg" alt="Teclado cyberModular neon laranja">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado2.jpg" alt="Teclado cyberModular neon verde">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado3.png" alt="Teclado cyberModular azul">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado4.jpeg" alt="Teclado cyberModular branco">
+            <img class="w3-image w3-hover-grayscale galeria" src="img/teclado5.png" alt="Teclado cyberModular preto/verde">
+          </div>
+          <div class="w3-display-middle"><button class="w3-btn w3-ripple w3-round w3-xxlarge">Monte já o seu!</button></div> <!--Botão (fictício) que leva ao catálogo/"interface de customização"-->
+        </div>
+      </div>
+
+      <div id="parceiros"> <!-- Empresas baseadas no dialogo com IA, logos genéricas baixadas do BrandCrowd -->
+        <h2>Visite nossos parceiros!</h2> 
+        <div class="w3-container w3-center" style="margin:0px 8px; border-left: 5px solid #1829e4">
+          <img src="img/logo1.png" style="width:20%" class="w3-hover-grayscale w3-margin" alt="Logo da BytewearApparel">
+          <img src="img/logo2.png" style="width:20%" class="w3-hover-grayscale w3-margin" alt="Logo da RetroArcade Play">
+          <img src="img/logo3.png" style="width:20%" class="w3-hover-grayscale w3-margin" alt="Logo da Cosmokit Brinquedos">
+          <img src="img/logo4.png" style="width:20%" class="w3-hover-grayscale w3-margin" alt="Logo da Novalore RPG">
+        </div>
+      </div>
+
+      <div id="faq">
+        <h2>Dúvidas Frequentes</h2>
+        <ol style="margin: 0px 8px; border-left: 5px solid #1829e4">
+          <li class="w3-padding-16"><h4>Como sei qual a configuração ergonômica ideal para o formato da minha mão?</h4>
+          <i class="fa fa-reply"></i> Para começar, preencha o questionário em nossa interface de customização para receber recomendações personalizadas, ou baixe o aplicativo da loja cyberModular e acesse o scanner pela camera do seu smartphone! Confira o manual do usuário para informações mais detalhadas.</li>
+
+          <li class="w3-padding-16"><h4>(Parte individual) pode ser trocada depois da compra?</h4>
+          <i class="fa fa-reply"></i> Nossos mouses e teclado são projetados para serem compatíveis com qualquer peça <strong>no catálogo cyberModular</strong>, possibilitando a modificação por conta própria! Não nos responsabilizamos por danos causados pelo encaixe indevído com produtos de outros fabricantes.</li>
+
+          <li class="w3-padding-16"><h4>Não estou satisfeito com a minha compra, como faço a troca ou o reembolso?</h4>
+          <i class="fa fa-reply"></i> Você pode entrar em contato com o atendimento da cyberModular através de nosso número de telefone ou endereço de e-mail. Trocas são disponíveis apenas para peças compradas separadamente/em quantidade, e podem ser feitas na loja mais próxima com seu comprovante e número de protocolo em mãos.</li>
+
+          <li class="w3-padding-16"><h4>A Cyber faz envios internacionais? E como funciona a garantia?</h4>
+          <i class="fa fa-reply"></i> Atualmente fazemos entregas oficiais apenas para o Brasil, México, EUA e Canadá. O frete é calculado no momento da compra. Oferecemos uma garantia de 2 anos a partir da data da compra para qualquer produto completo, e uma garantia de 90 dias para peças de desgaste (como keycaps e skates de mouse).</li>
+
+          <li class="w3-padding-16"><h4>Os produtos são compatíveis com quais sistemas operacionais?</h4>
+          <i class="fa fa-reply"></i> Nossos produtos possuem firmware nativo de código aberto (via QMK/VIAL) compatível com Windows, macOS, Linux e distribuições customizadas, permitindo remapeamento completo das teclas e botões, e controle total da configuração dos LEDs.</li>
+        </ol>
+      </div>
+    </div>
+
+    <footer class="w3-container w3-bottom w3-border-top w3-border-dark-gray"> <!--Rodapé-->
+      <div class="w3-cell-row" style="max-width:50%"> <!-- Versão desktop -->
+        <div class="w3-cell w3-hide-medium w3-hide-small">
+          <p><i class="fa fa-map-marker fa-fw w3-xlarge w3-margin-right"></i> São Paulo, Brasil<br>
+          <i class="fa fa-phone fa-fw w3-xlarge w3-margin-right"></i> Telefone: 17 0000-0000<br>
+          <i class="fa fa-envelope fa-fw w3-xlarge w3-margin-right"></i> Email: cybermodpublico@gmail.com</p>
+        </div>
+        <div class="w3-cell w3-hide-medium w3-hide-small">
+          <p><i class="fa fa-facebook-official fa-fw w3-xlarge"></i><a href="https://www.facebook.com/">/cyber.modular</a><br>
+          <i class="fa fa-instagram fa-fw w3-xlarge"></i><a href="https://www.instagram.com/">/cybermodular.loja</a><br>
+          <i class="fa fa-twitter fa-fw w3-xlarge"></i><a href="https://x.com/">/cyberModular</a></p>
+        </div>
+      </div>
+      <div class="w3-hide-large w3-center" style="max-width:100%"> <!-- Versão mobile -->
+        <p><a href="https://maps.google.com/?q=São+Paulo,+Brasil" target="_blank"><i class="fa fa-map-marker fa-fw w3-xlarge w3-hover-opacity"></i></a> | <a href="tel:1700000000"><i class="fa fa-phone fa-fw w3-xlarge w3-hover-opacity"></i></a> | <a href="mailto:cybermodpublico@gmail.com"><i class="fa fa-envelope fa-fw w3-xlarge w3-hover-opacity"></i></a> | <a href="https://www.facebook.com/"><i class="fa fa-facebook-official fa-fw w3-xlarge w3-hover-opacity"></i></a> | <a href="https://www.instagram.com/"><i class="fa fa-instagram fa-fw w3-xlarge w3-hover-opacity"></i></a> | <a href="https://x.com/"><i class="fa fa-twitter fa-fw w3-xlarge w3-hover-opacity"></i></a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
